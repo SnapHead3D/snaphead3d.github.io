@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SnapHead: realistic 3D heads from a single photo</title>
+<meta name="description" content="Give a portrait to Claude Code, Codex or OpenCode and get back a textured 3D head you can edit and open in Blender.">
+<meta name="theme-color" content="#dfe3e7">
+<link rel="canonical" href="https://snaphead3d.github.io/">
+<link rel="alternate" hreflang="en" href="https://snaphead3d.github.io/">
+<link rel="alternate" hreflang="zh-CN" href="https://snaphead3d.github.io/zh/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SnapHead: realistic 3D heads from a single photo">
+<meta property="og:description" content="Give a portrait to Claude Code, Codex or OpenCode and get back a textured 3D head you can edit and open in Blender.">
+<meta property="og:url" content="https://snaphead3d.github.io/">
+<meta property="og:image" content="https://snaphead3d.github.io/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="./assets/logo.svg?v=629781173c" type="image/svg+xml">
+<link rel="preload" href="./assets/instrument-sans.woff2?v=629781173c" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./assets/style.css?v=629781173c">
+<script type="module" src="./assets/app.js?v=629781173c"></script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="./"><img src="./assets/logo.svg?v=629781173c" alt="" width="32" height="32">SnapHead</a>
+  <nav>
+    <a href="https://github.com/SnapHead3D/SnapHead/blob/main/GUIDE.md">Guide</a>
+    <a href="https://github.com/SnapHead3D/SnapHead">GitHub</a>
+    <a href="zh/" lang="zh-CN" hreflang="zh-CN">中文</a>
+  </nav>
+</header>
+<main>
+<section class="hero">
+  <div class="pitch">
+    <h1>Realistic 3D heads from a single photo</h1>
+    <p>Give a portrait to Claude Code, Codex or OpenCode. You get back a textured 3D head that you can edit and open in Blender.</p>
+    <div class="actions">
+      <button class="primary" type="button" data-copy data-done="Copied">Copy install prompt</button>
+      <a class="second" href="https://github.com/SnapHead3D/SnapHead">View on GitHub</a>
+    </div>
+  </div>
+  <div class="stage" data-models="./assets/" data-stamp="629781173c" data-failed="The 3D view could not load. This is a still image.">
+    <div class="view" tabindex="0" role="application" aria-label="3D head. Use the arrow keys to turn it, and plus or minus to zoom.">
+      <img class="poster" data-id="hsr0028" src="./assets/hsr0028-poster.webp?v=629781173c" alt="" width="1200" height="1200" fetchpriority="high">
+      <img class="poster" data-id="hsr0102" src="./assets/hsr0102-poster.webp?v=629781173c" alt="" width="1200" height="1200" hidden loading="lazy">
+      <span class="hint">Drag to turn</span>
+      <span class="load" hidden></span>
+    </div>
+    <figure class="photo">
+      <img data-id="hsr0028" src="./assets/hsr0028-photo.webp?v=629781173c" alt="Woman with long dark hair, turned slightly to one side" width="560" height="600">
+      <img data-id="hsr0102" src="./assets/hsr0102-photo.webp?v=629781173c" alt="Woman with curly hair and a patterned headband, turned slightly to one side" width="560" height="600" hidden>
+      <figcaption>Input photo</figcaption>
+    </figure>
+    <div class="people">
+      <button type="button" data-person="hsr0028" data-stages="2.238,110.157,52.304,16.503,6.726" data-project="h-4e6efd6fa7de749c" data-exposure="1" aria-pressed="true" aria-label="Show the first person"><img src="./assets/hsr0028-photo.webp?v=629781173c" alt="" width="56" height="60"></button>
+      <button type="button" data-person="hsr0102" data-stages="5.606,111.648,34.95,16.091,7.422" data-project="h-45df6ae605645773" data-exposure="0.82" aria-pressed="false" aria-label="Show the second person"><img src="./assets/hsr0102-photo.webp?v=629781173c" alt="" width="56" height="60"></button>
+    </div>
+    <div class="tools">
+      <div class="modes" role="group" aria-label="Surface">
+        <button type="button" data-mode="texture" aria-pressed="true">Texture</button>
+        <button type="button" data-mode="clay" aria-pressed="false">Shape</button>
+        <button type="button" data-mode="normal" aria-pressed="false">Normals</button>
+        <button type="button" data-mode="mesh" aria-pressed="false">Mesh</button>
+      </div>
+      <div class="lens">
+        <button type="button" data-reset>Match photo</button>
+        <button type="button" data-zoom="-1" aria-label="Zoom out">−</button>
+        <button type="button" data-zoom="1" aria-label="Zoom in">+</button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="run">
+  <div class="head"><h2>One request, one finished head</h2><p>Your agent runs SnapHead on your own machine and checks the preview before it exports the file.</p></div>
+  <div class="session">
+    <p class="ask">Turn portrait.jpg into a 3D head and export the GLB.</p>
+    <p class="cmd">snaphead build portrait.jpg --wait</p>
+    <ol class="time">
+      <li style="--share:2.2"><span>Find the face</span><b><i>2</i> s</b></li>
+      <li style="--share:110.2"><span>Fit the face shape</span><b><i>110</i> s</b></li>
+      <li style="--share:52.3"><span>Build the full head</span><b><i>52</i> s</b></li>
+      <li style="--share:16.5"><span>Make the textures</span><b><i>17</i> s</b></li>
+      <li style="--share:6.7"><span>Check and preview</span><b><i>7</i> s</b></li>
+    </ol>
+    <p class="cmd">snaphead export <span data-project-id>h-4e6efd6fa7de749c</span> --out head.glb</p>
+    <p class="answer">Your head is ready in head.glb.</p>
+  </div>
+  <p class="took" data-text="The head above took {n} seconds on four CPU cores, with no GPU.">The head above took 188 seconds on four CPU cores, with no GPU.</p>
+</section>
+<section class="spec">
+  <h2>What you get</h2>
+  <dl>
+    <div><dt>File</dt><dd>One GLB with the mesh and base color, normal and roughness maps for the face, scalp and neck.</dd></div>
+    <div><dt>Editing</dt><dd>Eight regions, from the forehead to the jaw. Each edit is saved as a new version, so you can compare and go back.</dd></div>
+    <div><dt>Agents</dt><dd>Skills for Claude Code, Codex and OpenCode. Other clients can connect through MCP, and there is a command line.</dd></div>
+    <div><dt>System</dt><dd>Linux on x86-64. Once installed, it works offline.</dd></div>
+    <div><dt>Next</dt><dd>Heads are static and bald for now. Hair generation is in development.</dd></div>
+  </dl>
+</section>
+<section class="install" id="install">
+  <div class="head"><h2>Let your agent install it</h2><p>Paste this into your agent. It checks the system, installs SnapHead and builds a sample head to confirm that everything works.</p></div>
+  <div class="prompt">
+    <pre tabindex="0" id="prompt">Install SnapHead on this machine and verify that it works.
+
+1. Read these instructions and follow them step by step:
+   https://raw.githubusercontent.com/SnapHead3D/SnapHead/main/AGENT_INSTALL.md
+2. Ask me before you use sudo or change anything outside my home directory.
+3. When you finish, show me the preview of the sample head.</pre>
+    <button class="primary" type="button" data-copy data-done="Copied">Copy install prompt</button>
+  </div>
+  <p><a href="https://github.com/SnapHead3D/SnapHead#install-from-the-command-line">Install from the command line</a></p>
+</section>
+</main>
+<footer>
+  <nav><a href="https://github.com/SnapHead3D/SnapHead">GitHub</a><a href="https://github.com/SnapHead3D/SnapHead/blob/main/examples/README.md">Gallery</a><a href="https://github.com/SnapHead3D/SnapHead/blob/main/MODEL_CARD.md">Model notes</a><a href="https://github.com/SnapHead3D/SnapHead/blob/main/THIRD_PARTY.md">Credits</a><a href="https://github.com/SnapHead3D/SnapHead/blob/main/LICENSE">License</a></nav>
+  <p>Photos: <a href="https://www.digitalrealitylab.com/blog/hsrd-100/">HSRD-100</a> by Digital Reality Lab, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and reconstructed.</p>
+</footer>
+<p class="sr" role="status" aria-live="polite" data-status></p>
+</body>
+</html>
