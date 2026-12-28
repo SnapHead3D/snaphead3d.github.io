@@ -52,8 +52,8 @@
       <figcaption>输入照片</figcaption>
     </figure>
     <div class="people">
-      <button type="button" data-person="hsr0028" data-stages="11.771,238.232,104.577,20.931,53.215,72.153" data-project="h-655ea65e82f3a593" data-exposure="1" aria-pressed="true" aria-label="查看第一位"><img src="../assets/hsr0028-photo.webp?v=6044681a9f" alt="" width="56" height="60"></button>
-      <button type="button" data-person="hsr0102" data-stages="12.895,234.163,81.693,23.951,51.087,71.883" data-project="h-f47148cc8a78ee46" data-exposure="0.82" aria-pressed="false" aria-label="查看第二位"><img src="../assets/hsr0102-photo.webp?v=6044681a9f" alt="" width="56" height="60"></button>
+      <button type="button" data-person="hsr0028" data-stages="13.563,228.805,110.01,21.068,51.251,64.183" data-project="h-7eb052810d7e730e" data-exposure="1" aria-pressed="true" aria-label="查看第一位"><img src="../assets/hsr0028-photo.webp?v=6044681a9f" alt="" width="56" height="60"></button>
+      <button type="button" data-person="hsr0102" data-stages="17.154,219.143,90.609,19.75,50.117,61.109" data-project="h-a23203cbba49bca8" data-exposure="0.82" aria-pressed="false" aria-label="查看第二位"><img src="../assets/hsr0102-photo.webp?v=6044681a9f" alt="" width="56" height="60"></button>
     </div>
     <div class="tools">
       <div class="modes" role="group" aria-label="显示方式">
@@ -76,17 +76,17 @@
     <p class="ask">把 portrait.jpg 做成三维头模，导出四边面 FBX。</p>
     <p class="cmd">snaphead build portrait.jpg --wait</p>
     <ol class="time">
-      <li style="--share:11.8"><span>找到人脸</span><b><i>12</i> 秒</b></li>
-      <li style="--share:238.2"><span>拟合脸型</span><b><i>238</i> 秒</b></li>
-      <li style="--share:104.6"><span>生成完整头部</span><b><i>105</i> 秒</b></li>
-      <li style="--share:20.9"><span>制作贴图</span><b><i>21</i> 秒</b></li>
-      <li style="--share:53.2"><span>拟合面部毛发</span><b><i>53</i> 秒</b></li>
-      <li style="--share:72.2"><span>检查与预览</span><b><i>72</i> 秒</b></li>
+      <li style="--share:13.6"><span>找到人脸</span><b><i>14</i> 秒</b></li>
+      <li style="--share:228.8"><span>拟合脸型</span><b><i>229</i> 秒</b></li>
+      <li style="--share:110.0"><span>生成完整头部</span><b><i>110</i> 秒</b></li>
+      <li style="--share:21.1"><span>制作贴图</span><b><i>21</i> 秒</b></li>
+      <li style="--share:51.3"><span>拟合面部毛发</span><b><i>51</i> 秒</b></li>
+      <li style="--share:64.2"><span>检查与预览</span><b><i>64</i> 秒</b></li>
     </ol>
-    <p class="cmd">snaphead export <span data-project-id>h-655ea65e82f3a593</span> --out head.fbx</p>
+    <p class="cmd">snaphead export <span data-project-id>h-7eb052810d7e730e</span> --out head.fbx</p>
     <p class="answer">头模已经导出到 head.fbx。</p>
   </div>
-  <p class="took" data-text="多任务并行测试中，此头模使用四个 CPU 核心，耗时 {n} 秒。">多任务并行测试中，此头模使用四个 CPU 核心，耗时 501 秒。</p>
+  <p class="took" data-text="多任务并行测试中，此头模使用四个 CPU 核心，耗时 {n} 秒。">多任务并行测试中，此头模使用四个 CPU 核心，耗时 489 秒。</p>
 </section>
 <section class="spec">
   <h2>你会得到什么</h2>
@@ -95,8 +95,8 @@
     <div><dt>文件</dt><dd>GLB、OBJ、FBX 或 USDZ，后三种保留头模四边面，毛丝使用三角面。基础色、法线与粗糙度贴图覆盖面部、头皮和颈部。</dd></div>
     <div><dt>编辑</dt><dd>31 个滑杆，按毫米调整头型、面部和颈部。每次编辑都会存成新版本，方便对比和回退。</dd></div>
     <div><dt>Agent</dt><dd>为 Claude Code、Codex、DeepSeek Harness 和 OpenCode 提供 Skill。其他客户端可以通过 MCP 接入，也可以直接用命令行。</dd></div>
-    <div><dt>系统</dt><dd>目前支持 Linux，安装后可离线使用。</dd></div>
-    <div><dt>面部毛发</dt><dd>眉毛、睫毛和胡须由独立的三维毛丝构成，可分区编辑。头发生成仍在开发中。</dd></div>
+    <div><dt>系统</dt><dd>x86-64 架构的 Linux。安装完成后可以离线使用。</dd></div>
+    <div><dt>后续</dt><dd>眉毛、睫毛和胡须均可独立编辑。头发生成仍在开发中。</dd></div>
   </dl>
 </section>
 <section class="install" id="install">
