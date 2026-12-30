@@ -8,4 +8,6 @@ Photos: [HSRD-100](https://www.digitalrealitylab.com/blog/hsrd-100/) by Digital 
 
 [Onyx](https://snaphead3d.github.io/?sample=onyx) is a fictional portrait generated with OpenAI ImageGen and reconstructed with SnapHead 0.6.0.
 
-The meshes adapt ICT FaceKit Light. See the [third-party notices](https://github.com/SnapHead3D/SnapHead/blob/main/THIRD_PARTY.md).
+[Flint](https://snaphead3d.github.io/?sample=flint) is a fictional portrait adapted from OpenAI ImageGen images and refined in SnapHead.
+
+The meshes adapt [ICT FaceKit Light](assets/ICT-LICENSE). See the [third-party notices](https://github.com/SnapHead3D/SnapHead/blob/main/THIRD_PARTY.md).
